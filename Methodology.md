@@ -7,12 +7,23 @@ Profiling is the process of creating FHIR resources including:
 
 Profiling also creates documentation (e.g. patterns of use). Assets are held by the HL7-UK organisation on GitHub [https://github.com/HL7-UK]. Assets are licensed under Apache 2 license [http://www.apache.org/licenses/LICENSE-2.0]. Assets are managed by an editorial team representing stakeholders.
 
-The repository uses the gitflow pattern [http://nvie.com/posts/a-successful-git-branching-model/]. Latest versions of assets are available on develop branch. Latest version of documentation is published as GitHub pages.
+The repository uses the gitflow pattern [http://nvie.com/posts/a-successful-git-branching-model/]. Latest versions of assets are available on develop branch.
 
 ## Contribution
-Contributors are responsible for the customisation of resources to suit the requirements of the domain.
+Contributors are responsible for the customisation of resources to suit the requirements of the domain. The mechanism for contribution depends on the type of change:
 
-Contributors create a GitHub account and fork the develop branch of the repository, editing as they wish. When a contributor has a change to propose they make changes to the develop branch by submitting pull requests. There are no restrictions on how a repository can be forked - individual contributors may fork a repository or an organisation may create their own fork to channel contributions. Similarly, the pull requests are expected to range from corrections to spelling mistakes through to entire new profiles. All we ask is that improvements are contributed back to the main branch for the benefit of all.
+### New features
+New features are a set of changes that adapt and extend CareConnect to support a new functionality. For example, medications reconciliation or appointment booking.
+
+1. Contributors contact the CareConnect curators with details of the new functionality. 
+1. Curators create a feature branch to hold the new functionality. 
+1. Contributors create a GitHub account and fork the feature branch of the repository, editing as they wish. When a contributor has a change to propose they make changes to the feature branch by submitting pull requests. There are no restrictions on how a repository can be forked - individual contributors may fork a repository or an organisation may create their own fork to channel contributions. 
+1. When the set of changes is complete the curators will promote the feature branch to the develop branch. 
+
+### Small changes
+Small changes aren't adding new functionality, but are improving the quality of CareConnect. For example spelling corrections and clarifications.
+
+Contributors create a GitHub account and fork the develop branch of the repository, editing as they wish. When a contributor has a change to propose they make changes to the develop branch by submitting pull requests. 
 
 ## Curation
 Curators are responsible for coordinating the publishing of resources created by the community of contributors.
