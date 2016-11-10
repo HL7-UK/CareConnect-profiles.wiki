@@ -7,8 +7,7 @@ Profiling is the process of creating FHIR resources including:
 
 Profiling also creates documentation (e.g. patterns of use). Assets are held by the HL7-UK organisation on GitHub [https://github.com/HL7-UK]. Assets are licensed under Apache 2 license [http://www.apache.org/licenses/LICENSE-2.0]. Assets are managed by an editorial team representing stakeholders.
 
-The repository uses the gitflow pattern [http://nvie.com/posts/a-successful-git-branching-model/]. Balloted versions of assets are published on the master branch. Latest versions of assets are available on develop branch. A feature/sandbox branch is available to experiment with - no changes to feature/sandbox will ever be published to develop!
-[gitflow model for Care-Connect](https://s3-us-west-1.amazonaws.com/contattafiles/tnt373/JghbFLTBAjtEU2B/Care-Connect%20gitflow%20model.pdf)
+The repository uses the gitflow pattern [http://nvie.com/posts/a-successful-git-branching-model/], [adapted for Care-Connect](https://s3-us-west-1.amazonaws.com/contattafiles/tnt373/JghbFLTBAjtEU2B/Care-Connect%20gitflow%20model.pdf). Balloted versions of assets are published on the master branch. Latest versions of assets are available on develop branch. A feature/sandbox branch is available to experiment with - no changes to feature/sandbox will ever be published to develop! 
 
 ## Contribution
 Contributors are responsible for the customisation of resources to suit the requirements of the domain. The mechanism for contribution depends on the type of change:
