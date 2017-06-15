@@ -2,7 +2,7 @@ The goal of the CareConnect project is to adapt the HL7® FHIR® standard and cr
 
 ### License
 
-Copyright © 2016 HL7 UK
+Copyright © 2016+ HL7 UK
 
 Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0
 
