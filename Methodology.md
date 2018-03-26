@@ -15,20 +15,20 @@ Contributors are responsible for the customisation of resources to suit the requ
 ### New features
 New features are a set of changes that adapt and extend CareConnect to support a new functionality. For example, medications reconciliation or appointment booking.
 
-1. Contributors contact the CareConnect curators with details of the new functionality. 
-1. Curators create a feature branch to hold the new functionality. 
+1. Contributors contact the CareConnect editors with details of the new functionality. 
+1. Editors create a feature branch to hold the new functionality. 
 1. Contributors create a GitHub account and fork the feature branch of the repository, editing as they wish. When a contributor has a change to propose they make changes to the feature branch by submitting pull requests. There are no restrictions on how a repository can be forked - individual contributors may fork a repository or an organisation may create their own fork to channel contributions. 
-1. When the set of changes is complete the curators will promote the feature branch to the develop branch. 
+1. When the set of changes is complete the editors will promote the feature branch to the develop branch. 
 
 ### Small changes
 Small changes aren't adding new functionality, but are improving the quality of CareConnect. For example spelling corrections and clarifications.
 
 Contributors create a GitHub account and fork the develop branch of the repository, editing as they wish. When a contributor has a change to propose they make changes to the develop branch by submitting pull requests. 
 
-## Curation
-Curators are responsible for coordinating the publishing of resources created by the community of contributors.
+## Publication
+Editors are responsible for coordinating the publishing of resources created by the community of contributors.
 
-Curators review pull requests for consistency prior to merging into develop. Periodically, editors create a release candidate. Where appropriate, editors seek wider review of assets within release candidate including clinical review, connectathon testing. Following successful review, assets are marked as active and published to master branch. 
+Editors review pull requests for consistency prior to merging into develop. Periodically, editors create a release candidate. Where appropriate, editors seek wider review of assets within release candidate including clinical review, connectathon testing. Following successful review, assets are marked as active and published to master branch. 
 
 ## Editorial policy
 Profiles should follow the HL7 FHIR standard so that standard tooling can be used.
