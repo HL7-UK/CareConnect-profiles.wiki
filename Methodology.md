@@ -62,17 +62,17 @@ Names will be informative to implementers and consistent across the profiles.
 
 The scheme for profile naming is:
 
-CareConnect-{{profile.name}}-{{major}}
+{{base}}-CareConnect-{{profile.name}}-{{major}}.xml
 The scheme for file naming is:
 
-CareConnect-{{profile.name}}-{{major}}.{{resourceType in lowercase}}.xml
+{{base}}-CareConnect-{{profile.name}}-{{major}}.xml
 The scheme for urls is:
 
-http://hl7.org.uk/CareConnect-{{profile.name}}-{{major}}.{{resourceType in lowercase}}.xml
+https://fhir.hl7.org.uk/{{type}}/{{base}}-CareConnect-{{profile.name}}-{{major}}.xml
 
 #### Versioning
 
-Resource versioning follows Semantic Versioning [http://semver.org/]. Resources carry major version in name (e.g. CareConnect-Foo-2) and major/minor version within StructureDefinition/Conformance.
+Resource versioning follows Semantic Versioning [http://semver.org/]. Resources carry major version in name (e.g. Extension-CareConnect-Foo-2) and major/minor version within StructureDefinition/Conformance.
 
 Major versions will be maintained in parallel for a period of time before deprecation (period to be confirmed, but anticipated to be at least 12 months).
 
